@@ -41,6 +41,7 @@ Write one page you could use this term – a welcome page, a reading list or a s
 4. **License** it with a line at the bottom, such as  
    `This page by Your Name is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).`
 5. **Commit** the file to save it
+6. **Swap** with the person next to you – view each other's page on GitHub or Codeberg and check the Markdown shows as you meant
 
 **Finished early?** Add an image, or a second page that links back to the first.
 
