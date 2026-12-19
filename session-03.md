@@ -24,6 +24,13 @@
 3. **Publish** it with **Publish as a Web Page**, then copy the link it gives you
 4. **Check** the link on your phone
 
+<details>
+<summary>Show a hint</summary>
+
+Can't find the address? Open your `README.md` on GitHub or Codeberg, then copy the address from your browser's address bar – it ends in `README.md`.
+
+</details>
+
 **Want different fonts or colours?** Choose **Show More Page Appearance Options »**, change what you like, then publish again for an updated link.
 
 ## Share and Embed
