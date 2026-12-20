@@ -25,7 +25,7 @@
 4. **Check** the link on your phone
 
 <details>
-<summary>Show a hint</summary>
+<summary>Show answer</summary>
 
 Can't find the address? Open your `README.md` on GitHub or Codeberg, then copy the address from your browser's address bar – it ends in `README.md`.
 
