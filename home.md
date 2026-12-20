@@ -7,11 +7,10 @@ A hands-on workshop for educators
 **When and where:** Your Date · 1:00–3:30 pm · Your Location
 
 ### You'll Leave With
-:far fa-circle-check fa-fw: A page of your own, written in Markdown and published at a link you can share
 
-:far fa-circle-check fa-fw: A Creative Commons licence chosen for your work
-
-:far fa-circle-check fa-fw: Next steps for growing that page into a guide or course
+- [x] A page of your own, written in Markdown and published at a link you can share
+- [x] A Creative Commons licence chosen for your work
+- [x] Next steps for growing that page into a guide or course
 
 [Start the Workshop »](welcome.md ':class=button-rounded')
 
