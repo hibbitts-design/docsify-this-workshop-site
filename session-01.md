@@ -38,4 +38,10 @@
 3. **Get** its exact wording from the [Creative Commons licence chooser](https://chooser-beta.creativecommons.org/)
 4. **Share** your choice with the person next to you – what made you decide?
 
+**Key Points**
+
+- An open licence gives everyone the 5Rs – to retain, reuse, revise, remix and redistribute your work
+- Plain Markdown files make sharing, moving and reusing practical
+- CC BY allows the widest reuse; CC BY-SA keeps adaptations open
+
 [Next: Writing in Markdown](session-02.md ':class=button-rounded')

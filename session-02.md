@@ -45,4 +45,10 @@ Write one page you could use this term – a welcome page, a reading list or a s
 
 **Finished early?** Add an image, or a second page that links back to the first.
 
+**Key Points**
+
+- A few marks – `#`, `**`, `-` and `[link](…)` – cover most pages
+- Blank lines keep paragraphs, headings and lists apart
+- A licence line at the bottom tells others how they can reuse your page
+
 [Next: Publishing and Sharing](session-03.md ':class=button-rounded')
