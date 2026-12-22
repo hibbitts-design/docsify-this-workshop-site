@@ -41,7 +41,7 @@ Make It Yours
 
 - `home.md` – the workshop's title, date, time and place, what people leave with, and what to bring
 - `welcome.md` – how the workshop runs, breaks and where to get help
-- `agenda.md` – each session with its activities and times, a link to present it, and the breaks
+- `agenda.md` – each session with its activities and times, and the breaks
 - `session-01.md` to `session-03.md` – learning objectives, a short introduction and a hands-on activity
 - `resources.md` and `contact.md` (Keep Going) – links to present each session, tools, next steps and the facilitator's contact details
 - `_sidebar.md` – the sessions and the Quick Links for shared notes and feedback
